@@ -4,3 +4,9 @@ To install the Apix project, you will need to use a git service. After cloning t
 git clone https://github.com/aligurbuz/apix.git
 composer install
 ```
+
+It is often helpful to have different configuration values based on the environment where the application is running. For example, you may wish to use a different cache driver locally than you do on your production server.
+
+To make this a cinch, Apix utilizes the DotEnv PHP library by Vance Lucas. In a fresh Apix installation, the root directory of your application will contain a .env.example file. If you install Apix via Composer, this file will automatically be renamed to .env. Otherwise, you should rename the file manually.
+
+Your .env file should not be committed to your application's source control, since each developer / server using your application could require a different environment configuration. Furthermore, this would be a security risk in the event an intruder gain access to your source control repository, since any sensitive credentials would get exposed.
