@@ -18,4 +18,4 @@ Your .env file should not be committed to your application's source control, sin
 ```bash
 cp .env.example .env
 ```
-> You should rename the file manually for windows
+> You should rename the file (to .env from .env.example) manually for windows
