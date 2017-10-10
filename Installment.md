@@ -3,7 +3,7 @@ To install the Apix project, you will need to use a git service. After cloning t
 ## Terminal Command For Installment 
 
 ```bash
-git clone https://github.com/aligurbuz/apix.git
+git clone https://github.com/aligurbuz/apix.git folderName
 composer install
 ```
 
