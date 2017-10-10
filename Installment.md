@@ -11,7 +11,9 @@ To make this a cinch, Apix utilizes the DotEnv PHP library by Vance Lucas. In a 
 
 Your .env file should not be committed to your application's source control, since each developer / server using your application could require a different environment configuration. Furthermore, this would be a security risk in the event an intruder gain access to your source control repository, since any sensitive credentials would get exposed.
 
+##For Linux 
 
 ```bash
 cp .env.example .env
 ```
+> You should rename the file manually for windows
